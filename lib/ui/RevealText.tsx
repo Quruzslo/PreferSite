@@ -22,7 +22,7 @@ const word: Variants = {
   },
 };
 
-// Szavanként alulról beúszó szöveg. Minden szó egy saját maszkban mozog.
+// Szavanként alulról beúszó szöveg
 export default function RevealText({
   text,
   as = "h2",
@@ -58,7 +58,7 @@ export default function RevealText({
         <span key={i}>
           <span
             aria-hidden
-            className="-mb-[0.12em] inline-block max-w-full overflow-hidden pb-[0.12em] align-top"
+            className=" inline-block max-w-full overflow-hidden pb-[0.12em] align-top"
           >
             <motion.span className="inline-block" variants={word}>
               {w}

@@ -38,8 +38,7 @@ function scrollToTarget(
   }
 }
 
-// Oldalváltáskor egy sötét függöny alulról eltakarja az oldalt, közben
-// betölt az új oldal, majd a függöny felfelé kicsúszik.
+// Oldalváltáskor animáció
 export function TransitionProvider({ children }: { children: ReactNode }) {
   const router = useRouter();
   const pathname = usePathname();

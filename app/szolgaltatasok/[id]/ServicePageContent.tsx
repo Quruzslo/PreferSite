@@ -115,7 +115,7 @@ export default function ServicePageContent({
         <div className="w-full flex flex-col lg:w-1/2 justify-center">
           <nav
             aria-label="Morzsamenü"
-            className="mb-8 text-[15px] lg:text-[20px]"
+            className="mb-8  text-[15px] lg:text-[20px] py-[5px] px-[15px] border-1 border-green w-fit rounded-full"
           >
             <TransitionLink
               href="/#szolgaltatasok"
@@ -126,7 +126,7 @@ export default function ServicePageContent({
             <span className="mx-2 text-stone" aria-hidden>
               /
             </span>
-            <span aria-current="page" className="font-bold">
+            <span aria-current="page" className="">
               {shortName}
             </span>
           </nav>
@@ -134,10 +134,10 @@ export default function ServicePageContent({
           <RevealText
             as="h1"
             text={service.hero.title}
-            className="type-h1 !text-[20px] lg:!text-[40px] my-[25px]"
+            className="type-h1 !text-[20px] lg:!text-[50px] my-[25px]"
             delay={0.1}
           />
-          <p className="type-lead !text-[15px] lg:text-[20px] mb-[25px]">
+          <p className="type-lead !text-[15px] lg:!text-[20px] mb-[25px]">
             {service.hero.subtitle}
           </p>
           <ArrowButton href="/kapcsolat" variant="green">
