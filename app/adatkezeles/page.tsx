@@ -140,20 +140,43 @@ export default function Adatkezeles() {
             </h2>
             <p>
               Az Adatkezelő az adatok biztonságos tárolása és a weboldal
-              üzemeltetése érdekében az alábbi adatfeldolgozót veszi igénybe:
+              üzemeltetése érdekében az alábbi adatfeldolgozókat veszi igénybe:
             </p>
             <ul className="list-disc list-inside space-y-1.5 pl-2">
               <li>
-                <strong className="font-bold">
-                  Tárhelyszolgáltató és Levelezés:
-                </strong>{" "}
-                [Tárhelyszolgáltató Cégneve, Székhelye]
+                <strong className="font-bold">Tárhelyszolgáltató:</strong>{" "}
+                Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, USA;
+                privacy@vercel.com; vercel.com). Funkció: a weboldal futtatása
+                és kiszolgálása, valamint a szervernaplók (IP-cím, böngésző
+                adatai, időpont) kezelése.
               </li>
               <li>
-                <strong className="font-bold">Funkció:</strong> A weboldal
-                forráskódjának, adatainak és az e-mail levelezésnek a tárolása.
+                <strong className="font-bold">Levelezés:</strong> Plus Five
+                Five, Inc. – Resend (2261 Market Street #5039, San Francisco, CA
+                94114, USA; resend.com). Funkció: a kapcsolatfelvételi űrlapon
+                megadott adatok e-mailben történő továbbítása, valamint az
+                info@prefersite.hu címre érkező levelek fogadása és tárolása.
+              </li>
+              <li>
+                <strong className="font-bold">
+                  Tartalomkiszolgálás és biztonság:
+                </strong>{" "}
+                Cloudflare, Inc. (101 Townsend Street, San Francisco, CA 94107,
+                USA; cloudflare.com). Funkció: a weboldal forgalmának
+                továbbítása, gyorsítótárazása és biztonsági szűrése, amelynek
+                során a látogatók IP-címét kezeli.
               </li>
             </ul>
+            <p className="leading-relaxed">
+              <strong className="font-bold">
+                Harmadik országba történő adattovábbítás:
+              </strong>{" "}
+              A fenti adatfeldolgozók az Amerikai Egyesült Államokban székelnek.
+              Az adatok továbbítása az EU–USA adatvédelmi keretrendszer (EU–U.S.
+              Data Privacy Framework) alapján történik, amely az Európai
+              Bizottság megfelelőségi határozata szerint megfelelő szintű
+              védelmet biztosít a személyes adatok számára.
+            </p>
           </div>
 
           {/* 5. Fejezet */}
