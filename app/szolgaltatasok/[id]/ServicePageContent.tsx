@@ -109,39 +109,47 @@ export default function ServicePageContent({
       {/* Hero */}
       <section
         data-theme="light"
-        className="grain bg-paper pb-20 pt-28 site-gutter md:pb-28 md:pt-32"
+        className="grain bg-white pb-20 pt-28 site-gutter md:pb-28 md:pt-32 w-full flex flex-col lg:flex-row "
       >
-        <nav aria-label="Morzsamenü" className="mb-8 text-[0.95rem]">
-          <TransitionLink
-            href="/#szolgaltatasok"
-            className="text-stone transition-colors hover:text-ink"
+        {/* Bal div------ */}
+        <div className="w-full flex flex-col lg:w-1/2 justify-center">
+          <nav
+            aria-label="Morzsamenü"
+            className="mb-8 text-[15px] lg:text-[20px]"
           >
-            Szolgáltatások
-          </TransitionLink>
-          <span className="mx-2 text-stone" aria-hidden>
-            /
-          </span>
-          <span aria-current="page">{shortName}</span>
-        </nav>
+            <TransitionLink
+              href="/#szolgaltatasok"
+              className="text-stone transition-colors hover:text-ink"
+            >
+              Szolgáltatások
+            </TransitionLink>
+            <span className="mx-2 text-stone" aria-hidden>
+              /
+            </span>
+            <span aria-current="page" className="font-bold">
+              {shortName}
+            </span>
+          </nav>
 
-        <RevealText
-          as="h1"
-          text={service.hero.title}
-          className="type-h1 max-w-[18ch]"
-          delay={0.1}
-        />
-
-        <div className="mt-12 grid gap-10 lg:grid-cols-12 lg:gap-x-8">
-          <div className="flex flex-col gap-6 lg:col-span-5">
-            <p className="type-lead max-w-[38ch]">{service.hero.subtitle}</p>
-            <ArrowButton href="/kapcsolat" variant="green">
-              {service.hero.ctaText.replace(/!$/, "")}
-            </ArrowButton>
-          </div>
-          <div className="relative aspect-[4/3] overflow-hidden rounded-[4px] bg-paper-deep lg:col-span-6 lg:col-start-7">
+          <RevealText
+            as="h1"
+            text={service.hero.title}
+            className="type-h1 !text-[20px] lg:!text-[40px] my-[25px]"
+            delay={0.1}
+          />
+          <p className="type-lead !text-[15px] lg:text-[20px] mb-[25px]">
+            {service.hero.subtitle}
+          </p>
+          <ArrowButton href="/kapcsolat" variant="green">
+            {service.hero.ctaText.replace(/!$/, "")}
+          </ArrowButton>
+        </div>
+        {/* Jobb div----------- */}
+        <div className="w-full flex flex-col lg:w-1/2">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-[4px]  lg:col-span-6 lg:col-start-7">
             <Image
               src={service.img}
-              alt=""
+              alt={service.seoTitle}
               fill
               priority
               sizes="(min-width: 1024px) 50vw, 100vw"
