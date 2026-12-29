@@ -25,8 +25,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.prefersite.hu"),
 
   title: {
-    default:
-      "Egyedi Weboldal, Webshop és CRM Fejlesztés Kaposváron | Prefersite",
+    default: "Weboldal készítés Somogy megyében | Prefersite",
     template: "%s | Prefersite",
   },
   description:
